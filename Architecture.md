@@ -1,0 +1,1 @@
+<img src='https://github.com/griMarina/Taitotalo-project/blob/main/documentation/architecture.png'/>
