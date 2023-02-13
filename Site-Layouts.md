@@ -1,0 +1,8 @@
+* [Index](https://github.com/griMarina/Taitotalo-project/wiki/Index)
+* [Catalog](https://github.com/griMarina/Taitotalo-project/wiki/Catalog)
+* [Product](https://github.com/griMarina/Taitotalo-project/wiki/Product)
+* [Cart](https://github.com/griMarina/Taitotalo-project/wiki/Cart)
+* [Log in](https://github.com/griMarina/Taitotalo-project/wiki/Log-in)
+* [Registration](https://github.com/griMarina/Taitotalo-project/wiki/Registration)
+* [Account](https://github.com/griMarina/Taitotalo-project/wiki/Account)
+* [Admin panel](https://github.com/griMarina/Taitotalo-project/wiki/Admin-panel)
