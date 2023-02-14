@@ -106,7 +106,7 @@
 
 
 ### Ohjelmointikielet ja -teknologiat:
-* **Frontend**: HTML, CSS/Sass, JavaScript
+* **Frontend**: HTML, CSS/SCSS, JavaScript
 * **Backend**: PHP
 * **Database**: MySQL
 * **IDE**: Visual Studio Code
