@@ -12,7 +12,7 @@ Viikko | Toiminto | Pvm | Huom.
 3 | Index sivu (html, css, php) | 10.2.2023  |
 4 | Tietokannan suunnittelu / ER-kaavio ( Entity–Relationship model) | 13.2.2023  |    
 4 | Catalog | 16.2.2023  |
-4 | Product |   | 
+4 | Product | 17.2.2023 | 
 5 | Cart |   |
 5 | Registration |   |  
 6 | Log in |   |  
