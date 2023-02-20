@@ -27,12 +27,12 @@
 * rekisteröityä / kirjautua sisään
 * antaa palautetta / ottaa yhteyttä
 
-**Ylläpitäjä voi:**
+**Admin voi:**
 * lisätä ja poistaa tuotteita
 * lisätä ja poistaa käyttäjiä 
 * muuttaa tuotteita
 * tarkastella ja käsitellä tilauksia
-* lähettää mainospostia
+<!--* lähettää mainospostia-->
 
 
 ### Käyttötapaukset:
@@ -49,61 +49,62 @@
 1. Käyttäjä valitsee haluamasi tuotteen, klikkaa Lisää ostoskoriin-painiketta.
 1. Järjestelmä päivittää ostoskorissa olevien tuotteiden määrän ja ilmoittaa, että tuote on lisätty ostoskoriin.
 
-**Käyttäjä tarkastelee omia tilauksia**
+<!--**Käyttäjä tarkastelee omia tilauksia**
 1. Käyttäjä siirtyy rekisteröintisivulle.
 1. Järjestelmä näyttää lomakkeen, jossa on kentät: sähköposti, salasana.
 1. Käyttäjä täyttää lomakkeen tiedot ja painaa Kirjautua sisään-painiketta.
 1. Järjestelmä ilmoittaa käyttäjälle kirjautumisen onnistumisesta.
-1. Järjestelmä näyttää käyttäjän ostohistoriaa
+1. Järjestelmä näyttää käyttäjän ostohistoriaa-->
 
-**Ylläpitäjän kirjautuminen**
-1. Ylläpitäjä siirtyy rekisteröintisivulle.
+*** 
+
+**Admin kirjautuminen**
+1. Admin siirtyy rekisteröintisivulle.
 1. Järjestelmä näyttää lomakkeen, jossa on kentät: sähköposti, salasana.
-1. Ylläpitäjä täyttää lomakkeen tiedot ja painaa Kirjautua sisään-painiketta.
+1. Admin täyttää lomakkeen tiedot ja painaa Kirjautua sisään-painiketta.
 1. Järjestelmä ilmoittaa käyttäjälle kirjautumisen onnistumisesta.
 
-**Ylläpitäjä tarkastelee / käsittele tilauksia**
-1. _Suoritetaan käyttötapaus ylläpitäjän kirjautuminen._
+<!--**Admin tarkastelee / käsittele tilauksia**
+1. _Suoritetaan käyttötapaus adminin kirjautuminen._
 1. Järjestelmä näyttää ohjauspaneelin, jossa on kaksi osaa: Asiakashallinta ja Tuotehallinta
-1. Ylläpitäjä painaa Asiakashallinta-painiketta. 
+1. Admin painaa Asiakashallinta-painiketta. 
 1. Järjestelmä näyttää kaikki tilaukset.
-1. Ylläpitäjä valitsee tilauksen.
+1. Admin valitsee tilauksen.
 1. Järjestelmä näyttää tilaustiedot: id, päivämäärä, asiakastiedot, tilauksen tila.
-1. Ylläpitäjä voi päivittää tilauksen tilan klikkaamalla sen vieressä olevaa painiketta.
+1. Admin voi päivittää tilauksen tilan klikkaamalla sen vieressä olevaa painiketta.
 1. Järjestelmä näyttää mahdolliset tilat avattavassa valikossa.
-1. Ylläpitäjä lisäää tuotetta
-1. Suoritetaan käyttötapaus ylläpitäjän kirjautuminen.
+1. Admin lisäää tuotetta
+1. Suoritetaan käyttötapaus adminin kirjautuminen.
 1. Järjestelmä näyttää ohjauspaneelin, jossa on kaksi osaa: Asiakashallinta ja Tuotehallinta
-1. Ylläpitäjä painaa Tuotehallinta-painiketta. 
+1. Admin painaa Tuotehallinta-painiketta. 
 1. Järjestelmä näyttää kaikki tuotteet ja Lisää-painike.
-1. Ylläpitäjä painaa ja Lisää-painiketta.
+1. Admin painaa ja Lisää-painiketta.
 1. Järjestelmä näyttää lomakkeen, jossa on kentät: nimi, kuvaus, kuva, hinta.
-1. Ylläpitäjä täyttää lomakkeen tiedot ja painaa Tallenna-painiketta.
-1. Järjestelmä ilmoittaa, että tuote on lisätty kaupan inventaarioon.
+1. Admin täyttää lomakkeen tiedot ja painaa Tallenna-painiketta.
+1. Järjestelmä ilmoittaa, että tuote on lisätty kaupan inventaarioon.-->
 
-**Ylläpitäjä poistaa tuotteen**
-1. _Suoritetaan käyttötapaus ylläpitäjän kirjautuminen._
+**Admin poistaa tuotteen**
+1. _Suoritetaan käyttötapaus adminin kirjautuminen._
 1. Järjestelmä näyttää ohjauspaneelin, jossa on kaksi osaa: Asiakashallinta ja Tuotehallinta
-1. Ylläpitäjä painaa Tuotehallinta-painiketta. 
+1. Admin painaa Tuotehallinta-painiketta. 
 1. Järjestelmä näyttää kaikki tuotteet ja Lisää-painike.
-1. Ylläpitäjä valitsee tuotteen.
+1. Admin valitsee tuotteen.
 1. Järjestelmä näyttää tuotetiedot: id, nimi, kuvaus, kuva, hinta ja kaksi painiketta: Muokkaa ja Poistaa.
-1. Ylläpitäjä painaa Poistaa-painiketta.
+1. Admin painaa Poistaa-painiketta.
 1. Järjestelmä kysyä ylläpitäjältä “Oletko varma, että haluat poistaa tuotteen?”
-1. Ylläpitäjä painaa OK-painiketta.
+1. Admin painaa OK-painiketta.
 1. Järjestelmä ilmoittaa, että tuote on poistettu kaupan inventaariosta.
 
-**Ylläpitäjä muuttaa tuotetta**
-1. _Suoritetaan käyttötapaus ylläpitäjän kirjautuminen._
+**Admin muuttaa tuotetta**
+1. _Suoritetaan käyttötapaus adminin kirjautuminen._
 1. Järjestelmä näyttää ohjauspaneelin, jossa on kaksi osaa: Asiakashallinta ja Tuotehallinta
-1. Ylläpitäjä painaa Tuotehallinta-painiketta. 
+1. Admin painaa Tuotehallinta-painiketta. 
 1. Järjestelmä näyttää kaikki tuotteet ja Lisää-painike.
-1. Ylläpitäjä valitsee tuotteen.
+1. Admin valitsee tuotteen.
 1. Järjestelmä näyttää tuotetiedot: id, nimi, kuvaus, kuva, hinta ja kaksi painiketta: Muokkaa ja Poistaa.
-1. Ylläpitäjä painaa Muokkaa-painiketta.
+1. Admin painaa Muokkaa-painiketta.
 1. Järjestelmä antaa ylläpitäjälle syöttää uusia tietoja.
-1. Ylläpitäjä syöttää uudet tiedot ja painaa Tallenna-painiketta
-
+1. Admin syöttää uudet tiedot ja painaa Tallenna-painiketta
 
 ### Ohjelmointikielet ja -teknologiat:
 * **Frontend**: HTML, CSS/SCSS, JavaScript
@@ -111,6 +112,4 @@
 * **Database**: MySQL
 * **IDE**: Visual Studio Code
 * **Source**: GitHub
-
-**Testaus**
-PHPUnit
+* **Testaus**: PHPUnit
