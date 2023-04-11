@@ -14,7 +14,7 @@
 ### Ei-toiminnalliset vaatimukset (non functional requirements):
 * Sivusto on yhteensopiva kaikenlaisissa mobiililaitteissa sekä web-selaimissa (Chrome, Firefox, Edge, Safari).
 * Hyväksyttävä sivuston latausnopeus.
-* Verkkosivuston suojaus: suojaus luvattomalta käytöltä, varmuuskopioiden luominen.
+* Verkkosivuston suojaus: suojaus luvattomalta käytöltä.
 * Ihmisten luettavissa olevat URL-osoitteet. (esimerkki: https://online-store/kids/shoes).
 * Verkkosivuston saavutettavuus (accessibility).
 
@@ -25,15 +25,12 @@
 * lisätä tuotteita ostoskoriin
 * tarkastella ostoskoria
 * rekisteröityä / kirjautua sisään
-* antaa palautetta / ottaa yhteyttä
 
 **Admin voi:**
 * lisätä ja poistaa tuotteita
 * lisätä ja poistaa käyttäjiä 
 * muuttaa tuotteita
 * tarkastella ja käsitellä tilauksia
-<!--* lähettää mainospostia-->
-
 
 ### Käyttötapaukset:
 **Käyttäjä rekisteröi**
@@ -49,12 +46,12 @@
 1. Käyttäjä valitsee haluamasi tuotteen, klikkaa Lisää ostoskoriin-painiketta.
 1. Järjestelmä päivittää ostoskorissa olevien tuotteiden määrän ja ilmoittaa, että tuote on lisätty ostoskoriin.
 
-<!--**Käyttäjä tarkastelee omia tilauksia**
+**Käyttäjä tarkastelee omia tilauksia**
 1. Käyttäjä siirtyy rekisteröintisivulle.
 1. Järjestelmä näyttää lomakkeen, jossa on kentät: sähköposti, salasana.
 1. Käyttäjä täyttää lomakkeen tiedot ja painaa Kirjautua sisään-painiketta.
 1. Järjestelmä ilmoittaa käyttäjälle kirjautumisen onnistumisesta.
-1. Järjestelmä näyttää käyttäjän ostohistoriaa-->
+1. Järjestelmä näyttää käyttäjän ostohistoriaa
 
 *** 
 
@@ -91,8 +88,6 @@
 1. Admin valitsee tuotteen.
 1. Järjestelmä näyttää tuotetiedot: id, nimi, kuvaus, kuva, hinta ja kaksi painiketta: Muokkaa ja Poistaa.
 1. Admin painaa Poistaa-painiketta.
-1. Järjestelmä kysyä ylläpitäjältä “Oletko varma, että haluat poistaa tuotteen?”
-1. Admin painaa OK-painiketta.
 1. Järjestelmä ilmoittaa, että tuote on poistettu kaupan inventaariosta.
 
 **Admin muuttaa tuotetta**
