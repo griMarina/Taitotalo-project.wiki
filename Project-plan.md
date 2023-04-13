@@ -1,5 +1,3 @@
-***
-
 ## Projektin tavoite ja tarkoitus:
 
 **Asiakas**: Yritys, joka haluaa myydä tuotteitaan verkossa.
