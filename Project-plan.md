@@ -53,7 +53,7 @@
 
 *** 
 
-**Admin kirjautuminen**
+**Adminin kirjautuminen**
 1. Admin siirtyy rekisteröintisivulle.
 1. Järjestelmä näyttää lomakkeen, jossa on kentät: sähköposti, salasana.
 1. Admin täyttää lomakkeen tiedot ja painaa Kirjautua sisään-painiketta.
