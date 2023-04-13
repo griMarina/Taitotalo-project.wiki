@@ -1,5 +1,5 @@
 # Project outline
-* [Project plan (FI)](https://github.com/griMarina/Taitotalo-project/wiki/Project-plan)
+* [Project plan & requirements (FI)](https://github.com/griMarina/Taitotalo-project/wiki/Project-plan)
 * [Schedule](https://docs.google.com/spreadsheets/d/1QoBhoDlwRHgLBxeiFnFpweR5xduXuK4dsoABau_WAxo/edit?usp=sharing)
 * [Sitemap](https://github.com/griMarina/Taitotalo-project/wiki/Sitemap)
 * [Site layouts](https://github.com/griMarina/Taitotalo-project/wiki/Site-Layouts)
