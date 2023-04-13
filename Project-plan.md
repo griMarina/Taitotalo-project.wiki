@@ -104,5 +104,5 @@
 * **Backend**: PHP
 * **Database**: MySQL
 * **IDE**: Visual Studio Code
-* **Source**: GitHub
 * **Testaus**: PHPUnit
+* **Source**: GitHub
